@@ -23,6 +23,10 @@ Aplicar consultas SQL estruturadas para extrair métricas operacionais, monitora
   9. `09_preco_maximo_fornecedor.sql` — Teto de preço praticado por cada fornecedor (`MAX`).
   10. `10_produtos_por_categoria_join.sql` — Cruzamento relacional exibindo o nome nominal da categoria ao lado de cada produto (`JOIN`).
   11. `11_relatorio_produtos_premium.sql` — Relatório consolidado de estoque e mix de produtos acima de $20 por categoria (`JOIN`, `WHERE`, `GROUP BY`, `ORDER BY`).
+  12. `12_pedidos_por_pais.sql` — Volume de pedidos expedidos por país de destino (`GROUP BY`, `ORDER BY`).
+  13. `13_clientes_recorrentes_having.sql` — Filtro de clientes com 15 ou mais pedidos realizados (`JOIN`, `HAVING`).
+  14. `14_clientes_inativos_left_join.sql` — Identificação de clientes cadastrados sem nenhum pedido registrado (`LEFT JOIN`, `IS NULL`).
+  15. `15_faturamento_por_pedido.sql` — Ranking dos 10 pedidos de maior receita bruta com cruzamento de clientes (`JOIN` múltiplo, `SUM`, `LIMIT`).
 
 ## Como Reproduzir
 1. Clone este repositório:
